@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="760" viewBox="0 0 1400 760" role="img" aria-labelledby="t d">
+<title id="t">Analytics project outcomes dashboard</title><desc id="d">Portfolio case-study metrics from Superstore, IT asset utilization, and hotel booking analysis sample datasets.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07111d"/><stop offset="1" stop-color="#03070d"/></linearGradient>
+ <linearGradient id="cyan" x2="1"><stop stop-color="#a8f7ff"/><stop offset="1" stop-color="#20bde8"/></linearGradient>
+ <linearGradient id="violet" x2="1"><stop stop-color="#bca7ff"/><stop offset="1" stop-color="#6f66e8"/></linearGradient>
+ <pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#3bdfff" stroke-opacity=".07"/></pattern>
+ <filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1400" height="760" rx="26" fill="url(#bg)"/><rect width="1400" height="760" rx="26" fill="url(#g)"/>
+<g font-family="Arial,sans-serif">
+ <text x="58" y="70" fill="#eafaff" font-size="32" font-weight="700" letter-spacing="2">ANALYTICS COMMAND CENTER</text>
+ <text x="60" y="105" fill="#58dff6" font-size="15" letter-spacing="4">PROJECT OUTCOMES / PORTFOLIO DATASETS / 2026</text>
+ <g transform="translate(55 145)">
+  <rect width="405" height="540" rx="18" fill="#0b1a28" stroke="#2bc9ef" stroke-opacity=".55"/>
+  <text x="28" y="44" fill="#79eaff" font-size="16" letter-spacing="2">01 / RETAIL PERFORMANCE</text>
+  <text x="28" y="91" fill="#f2fbff" font-size="39" font-weight="700">$8.95M</text><text x="30" y="117" fill="#91aebd" font-size="14">TOTAL SALES · SUPERSTORE SAMPLE</text>
+  <path d="M28 148H377" stroke="#29495a"/>
+  <text x="28" y="193" fill="#f2fbff" font-size="30" font-weight="700">$1.31M</text><text x="30" y="217" fill="#91aebd" font-size="14">TOTAL PROFIT</text>
+  <text x="28" y="274" fill="#f2fbff" font-size="30" font-weight="700">9,426</text><text x="30" y="298" fill="#91aebd" font-size="14">ORDERS ANALYSED · 2010–2013</text>
+  <text x="28" y="354" fill="#91aebd" font-size="13">INDEXED TREND · 2010 = 100</text>
+  <path d="M34 492V382M34 492H365" stroke="#557181" stroke-opacity=".7"/>
+  <path d="M48 472L142 451L236 420L345 394" fill="none" stroke="url(#cyan)" stroke-width="4" filter="url(#glow)"/>
+  <path d="M48 484L142 463L236 428L345 400" fill="none" stroke="#a78bfa" stroke-width="3"/>
+  <g fill="#b8f6ff"><circle cx="48" cy="472" r="5"/><circle cx="142" cy="451" r="5"/><circle cx="236" cy="420" r="5"/><circle cx="345" cy="394" r="5"/></g>
+  <g fill="#90a9b6" font-size="12"><text x="42" y="516">2010</text><text x="134" y="516">2011</text><text x="228" y="516">2012</text><text x="336" y="516">2013</text></g>
+  <text x="28" y="567" fill="#62e4ff" font-size="15" font-weight="700">~25% SALES GROWTH</text>
+  <text x="28" y="590" fill="#b7cbd5" font-size="13">~80% profit growth across period</text>
+  <text x="28" y="625" fill="#6f8a98" font-size="11">Values from documented sample project analysis.</text>
+ </g>
+ <g transform="translate(498 145)">
+  <rect width="405" height="540" rx="18" fill="#0b1a28" stroke="#a78bfa" stroke-opacity=".55"/>
+  <text x="28" y="44" fill="#c5b7ff" font-size="16" letter-spacing="2">02 / IT COST &amp; LICENSES</text>
+  <text x="28" y="91" fill="#f2fbff" font-size="39" font-weight="700">₹5.51 Cr</text><text x="30" y="117" fill="#91aebd" font-size="14">TOTAL IT SPEND · SAMPLE DATASET</text>
+  <path d="M28 148H377" stroke="#29495a"/>
+  <text x="28" y="193" fill="#f2fbff" font-size="30" font-weight="700">9,025</text><text x="30" y="217" fill="#91aebd" font-size="14">LICENSES PURCHASED</text>
+  <text x="28" y="274" fill="#f2fbff" font-size="30" font-weight="700">69.42%</text><text x="30" y="298" fill="#91aebd" font-size="14">OVERALL UTILIZATION</text>
+  <rect x="28" y="334" width="348" height="18" rx="9" fill="#253847"/><rect x="28" y="334" width="242" height="18" rx="9" fill="url(#violet)"/>
+  <text x="28" y="390" fill="#c5b7ff" font-size="25" font-weight="700">2,778 UNUSED</text><text x="30" y="414" fill="#91aebd" font-size="14">≈31% OF PURCHASED LICENSES</text>
+  <g transform="translate(28 448)">
+   <rect width="348" height="62" rx="9" fill="#131f30"/>
+   <text x="16" y="26" fill="#e8e1ff" font-size="17" font-weight="700">88% CONTRACTS</text>
+   <text x="16" y="46" fill="#a6a0c5" font-size="12">expired or due soon · renewal risk signal</text>
+  </g>
+  <text x="28" y="528" fill="#c5b7ff" font-size="14" font-weight="700">COST CONTROL OPPORTUNITY</text>
+  <text x="28" y="551" fill="#b7cbd5" font-size="12">Review unused seats before renewals.</text>
+  <text x="28" y="575" fill="#6f8a98" font-size="11">Sample project figures, not actual company savings.</text>
+ </g>
+ <g transform="translate(941 145)">
+  <rect width="405" height="540" rx="18" fill="#0b1a28" stroke="#4ce0b4" stroke-opacity=".55"/>
+  <text x="28" y="44" fill="#76f2c9" font-size="16" letter-spacing="2">03 / HOTEL BOOKING EDA</text>
+  <text x="28" y="91" fill="#f2fbff" font-size="39" font-weight="700">119,390</text><text x="30" y="117" fill="#91aebd" font-size="14">ORIGINAL ROWS IN DATASET</text>
+  <path d="M28 148H377" stroke="#29495a"/>
+  <text x="28" y="193" fill="#f2fbff" font-size="30" font-weight="700">87,396</text><text x="30" y="217" fill="#91aebd" font-size="14">ROWS AFTER DUPLICATE REMOVAL</text>
+  <text x="28" y="274" fill="#f2fbff" font-size="30" font-weight="700">27.49%</text><text x="30" y="298" fill="#91aebd" font-size="14">OVERALL CANCELLATION RATE</text>
+  <text x="28" y="354" fill="#91aebd" font-size="13">CANCELLATION BY HOTEL TYPE</text>
+  <text x="28" y="390" fill="#d7fff2" font-size="14">City Hotel</text><rect x="130" y="375" width="215" height="18" rx="9" fill="#243a3b"/><rect x="130" y="375" width="194" height="18" rx="9" fill="#4ce0b4"/><text x="352" y="390" fill="#d7fff2" font-size="13" text-anchor="end">30.04%</text>
+  <text x="28" y="430" fill="#d7fff2" font-size="14">Resort</text><rect x="130" y="415" width="215" height="18" rx="9" fill="#243a3b"/><rect x="130" y="415" width="152" height="18" rx="9" fill="#4ce0b4"/><text x="352" y="430" fill="#d7fff2" font-size="13" text-anchor="end">23.48%</text>
+  <g transform="translate(28 463)"><rect width="348" height="62" rx="9" fill="#132a2a"/><text x="16" y="26" fill="#d7fff2" font-size="17" font-weight="700">AUGUST = PEAK ARRIVALS</text><text x="16" y="46" fill="#a2c9bd" font-size="12">Seasonality matters for staffing and pricing.</text></g>
+  <text x="28" y="551" fill="#76f2c9" font-size="14" font-weight="700">14 VISUALIZATION SECTIONS</text>
+  <text x="28" y="575" fill="#b7cbd5" font-size="12">Cleaning, EDA, patterns &amp; recommendations.</text>
+  <text x="28" y="598" fill="#6f8a98" font-size="11">Dataset analysis; not live hotel operating data.</text>
+ </g>
+ <text x="58" y="722" fill="#6d8796" font-size="12" letter-spacing="1">SOURCE: PROJECT REPOSITORIES · DATASETS ARE SAMPLE / PUBLIC LEARNING DATA · METRICS ARE NOT CLIENT RESULTS</text>
+ <text x="1340" y="722" fill="#54dfff" font-size="12" text-anchor="end" letter-spacing="2">DD / ANALYTICS</text>
+</g></svg>
