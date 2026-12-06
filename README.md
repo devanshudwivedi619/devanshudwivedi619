@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://raw.githubusercontent.com/devanshudwivedi619/devanshudwivedi619/main/jarvisss.mp4" title="Click to play the full JARVIS intro">
-  <img src="https://raw.githubusercontent.com/devanshudwivedi619/devanshudwivedi619/main/jarvis-preview.gif" width="320" alt="Animated JARVIS intro preview — click to play the full MP4"/>
+  <img src="https://raw.githubusercontent.com/devanshudwivedi619/devanshudwivedi619/main/jarvis-preview.gif" width="100%" alt="Full-width 9:16 animated JARVIS intro — click to play the full MP4"/>
 </a>
 
 <sub>J.A.R.V.I.S. SYSTEM ONLINE</sub>
