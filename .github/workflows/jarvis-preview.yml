@@ -27,19 +27,23 @@ jobs:
           set -euo pipefail
           test -s jarvisss.mp4
           ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 jarvisss.mp4
-          # Center-crop to a true 9:16 portrait frame and use the full README width.
-          ffmpeg -y -i jarvisss.mp4 -t 8 -an -vf "fps=7,crop=810:1440:(iw-810)/2:0,scale=720:1280:flags=lanczos,split[s0][s1];[s0]palettegen=max_colors=96[p];[s1][p]paletteuse=dither=bayer" -loop 0 jarvis-preview.gif
+          # Create a true 9:16 MP4, retaining the source audio track.
+          ffmpeg -y -i jarvisss.mp4 -map 0:v:0 -map 0:a? -vf "crop=810:1440:(iw-810)/2:0,scale=720:1280:flags=lanczos,setsar=1" -c:v libx264 -preset medium -crf 22 -pix_fmt yuv420p -c:a aac -b:a 128k -movflags +faststart -shortest jarvis-vertical.mp4
+          test -s jarvis-vertical.mp4
+
+          # Make a matching silent looping preview for GitHub README.
+          ffmpeg -y -i jarvis-vertical.mp4 -t 8 -an -vf "fps=7,scale=720:1280:flags=lanczos,split[s0][s1];[s0]palettegen=max_colors=96[p];[s1][p]paletteuse=dither=bayer" -loop 0 jarvis-preview.gif
           if [ "$(stat -c%s jarvis-preview.gif)" -gt 8000000 ]; then
-            ffmpeg -y -i jarvisss.mp4 -t 7 -an -vf "fps=5,crop=810:1440:(iw-810)/2:0,scale=540:960:flags=lanczos,split[s0][s1];[s0]palettegen=max_colors=64[p];[s1][p]paletteuse=dither=bayer" -loop 0 jarvis-preview.gif
+            ffmpeg -y -i jarvis-vertical.mp4 -t 7 -an -vf "fps=5,scale=540:960:flags=lanczos,split[s0][s1];[s0]palettegen=max_colors=64[p];[s1][p]paletteuse=dither=bayer" -loop 0 jarvis-preview.gif
           fi
-          ls -lh jarvis-preview.gif
-          file jarvis-preview.gif
+          ls -lh jarvis-vertical.mp4 jarvis-preview.gif
+          file jarvis-vertical.mp4 jarvis-preview.gif
 
       - name: Commit preview
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add jarvis-preview.gif
+          git add jarvis-preview.gif jarvis-vertical.mp4
           if git diff --cached --quiet; then
             echo "Preview is already up to date."
           else
