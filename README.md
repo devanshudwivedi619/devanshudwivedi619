@@ -1,14 +1,14 @@
 <div align="center">
 
-<a href="https://raw.githubusercontent.com/devanshudwivedi619/devanshudwivedi619/main/jarvisss.mp4" title="Click to play the full JARVIS intro">
-  <img src="https://raw.githubusercontent.com/devanshudwivedi619/devanshudwivedi619/main/jarvis-preview.gif" width="100%" alt="Full-width 9:16 animated JARVIS intro — click to play the full MP4"/>
+<a href="https://raw.githubusercontent.com/devanshudwivedi619/devanshudwivedi619/main/jarvis-vertical.mp4" title="Click to play the full JARVIS intro">
+  <img src="https://raw.githubusercontent.com/devanshudwivedi619/devanshudwivedi619/main/jarvis-preview.gif" width="100%" alt="Full-width 9:16 animated JARVIS intro — click to play the full 9:16 MP4"/>
 </a>
 
 <sub>J.A.R.V.I.S. SYSTEM ONLINE</sub>
 
-<a href="https://raw.githubusercontent.com/devanshudwivedi619/devanshudwivedi619/main/jarvisss.mp4"><strong>▶ PLAY ORIGINAL INTRO WITH SOUND</strong></a>
+<a href="https://raw.githubusercontent.com/devanshudwivedi619/devanshudwivedi619/main/jarvis-vertical.mp4"><strong>▶ PLAY 9:16 INTRO WITH SOUND</strong></a>
 
-<sub>GIF preview is silent; open the original MP4 above for audio. Press play and turn volume on.</sub>
+<sub>GIF preview is silent; open the 9:16 MP4 above for audio. Press play and turn volume on.</sub>
 
 <br/>
 
