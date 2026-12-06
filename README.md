@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/holographic-header.svg" width="100%" alt="Devanshu Dwivedi — holographic data analytics profile banner" />
+<img src="./banner.svg" width="100%" alt="Devanshu Dwivedi — animated holographic Data Analyst banner" />
 
 <br/>
 
