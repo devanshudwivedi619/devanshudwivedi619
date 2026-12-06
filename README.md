@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="./banner.svg" width="100%" alt="Devanshu Dwivedi — animated holographic Data Analyst banner" />
+<video src="https://raw.githubusercontent.com/devanshudwivedi619/devanshudwivedi619/main/jarvisss.mp4" width="560" autoplay muted loop playsinline controls>
+  Your browser may not support inline video. <a href="https://github.com/devanshudwivedi619/devanshudwivedi619/blob/main/jarvisss.mp4">Watch the JARVIS intro video</a>.
+</video>
 
 <br/>
 
@@ -16,7 +18,6 @@
 <img src="https://komarev.com/ghpvc/?username=devanshudwivedi619&style=flat-square&color=0B6B69&label=PROFILE+VIEWS" alt="Profile views"/>
 
 </div>
-
 ---
 
 ## ◈ PROFILE / ABOUT ME
