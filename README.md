@@ -1,5 +1,11 @@
 <div align="center">
 
+<img src="./assets/profile-banner.svg" width="100%" alt="Devanshu Dwivedi — Data Analyst profile banner"/>
+
+</div>
+
+<div align="center">
+
 <a href="https://raw.githubusercontent.com/devanshudwivedi619/devanshudwivedi619/main/jarvis-vertical.mp4" title="Click to play the full JARVIS intro">
   <img src="https://raw.githubusercontent.com/devanshudwivedi619/devanshudwivedi619/main/jarvis-preview.gif" width="100%" alt="Full-width 9:16 animated JARVIS intro — click to play the full 9:16 MP4"/>
 </a>
