@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="610" viewBox="0 0 1400 610" role="img" aria-labelledby="t d">
+<title id="t">Portfolio analytics snapshot</title><desc id="d">Three holographic metric panels showing retail sales, IT license utilization and hotel booking cancellation results from learning datasets.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07131B"/><stop offset="1" stop-color="#0B252A"/></linearGradient>
+ <linearGradient id="teal" x2="1"><stop stop-color="#B8F7E8"/><stop offset="1" stop-color="#31C7B1"/></linearGradient>
+ <linearGradient id="lime" x2="1"><stop stop-color="#E8FFB0"/><stop offset="1" stop-color="#CCFF66"/></linearGradient>
+ <pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#7CD8C6" stroke-opacity=".07"/></pattern>
+</defs>
+<rect width="1400" height="610" rx="26" fill="url(#bg)"/><rect width="1400" height="610" rx="26" fill="url(#g)"/>
+<g font-family="Arial,sans-serif">
+ <text x="55" y="62" fill="#F0F7F4" font-size="30" font-weight="700" letter-spacing="2">ANALYTICS COMMAND CENTER</text>
+ <text x="58" y="94" fill="#9CCBC0" font-size="14" letter-spacing="4">PORTFOLIO DATASETS / SELECTED RESULTS</text>
+ <g transform="translate(52 126)">
+  <rect width="410" height="420" rx="18" fill="#0C2027" stroke="#31C7B1" stroke-opacity=".75"/>
+  <text x="28" y="42" fill="#8DE6D3" font-size="15" letter-spacing="2">01 / RETAIL PERFORMANCE</text>
+  <text x="28" y="103" fill="#F2F7F4" font-size="43" font-weight="700">$8.95M</text><text x="30" y="130" fill="#9CB8B2" font-size="14">TOTAL SALES · SAMPLE DATA</text>
+  <path d="M28 154H380" stroke="#34545A"/>
+  <text x="28" y="210" fill="#F2F7F4" font-size="34" font-weight="700">$1.31M</text><text x="30" y="235" fill="#9CB8B2" font-size="14">TOTAL PROFIT</text>
+  <text x="28" y="302" fill="#F2F7F4" font-size="34" font-weight="700">9,426</text><text x="30" y="327" fill="#9CB8B2" font-size="14">ORDERS ANALYSED · 2010–2013</text>
+  <path d="M30 370H376" stroke="#31C7B1" stroke-opacity=".55" stroke-width="4"/><path d="M30 370H300" stroke="url(#teal)" stroke-width="4"/>
+  <text x="28" y="400" fill="#CCFF66" font-size="13" letter-spacing="1">SALES &amp; PROFIT PERFORMANCE</text>
+ </g>
+ <g transform="translate(495 126)">
+  <rect width="410" height="420" rx="18" fill="#0C2027" stroke="#CCFF66" stroke-opacity=".65"/>
+  <text x="28" y="42" fill="#CCFF66" font-size="15" letter-spacing="2">02 / IT LICENSE UTILIZATION</text>
+  <text x="28" y="103" fill="#F2F7F4" font-size="43" font-weight="700">9,025</text><text x="30" y="130" fill="#9CB8B2" font-size="14">LICENSES PURCHASED</text>
+  <path d="M28 154H380" stroke="#34545A"/>
+  <text x="28" y="210" fill="#F2F7F4" font-size="34" font-weight="700">2,778</text><text x="30" y="235" fill="#9CB8B2" font-size="14">UNUSED LICENSES</text>
+  <rect x="28" y="278" width="352" height="20" rx="10" fill="#243A3D"/><rect x="28" y="278" width="108" height="20" rx="10" fill="url(#lime)"/>
+  <text x="28" y="335" fill="#CCFF66" font-size="28" font-weight="700">≈31%</text><text x="122" y="335" fill="#C5D8D2" font-size="14">OF LICENSES UNUSED</text>
+  <text x="28" y="400" fill="#9CB8B2" font-size="13">A signal to review seat allocation and renewals.</text>
+ </g>
+ <g transform="translate(938 126)">
+  <rect width="410" height="420" rx="18" fill="#0C2027" stroke="#31C7B1" stroke-opacity=".75"/>
+  <text x="28" y="42" fill="#8DE6D3" font-size="15" letter-spacing="2">03 / HOTEL BOOKING DEMAND</text>
+  <text x="28" y="103" fill="#F2F7F4" font-size="43" font-weight="700">27.49%</text><text x="30" y="130" fill="#9CB8B2" font-size="14">OVERALL CANCELLATION RATE</text>
+  <path d="M28 154H380" stroke="#34545A"/>
+  <text x="28" y="205" fill="#DCEAE5" font-size="15">CITY HOTEL</text><rect x="28" y="220" width="350" height="17" rx="8" fill="#243A3D"/><rect x="28" y="220" width="315" height="17" rx="8" fill="url(#teal)"/><text x="28" y="260" fill="#CCFF66" font-size="18" font-weight="700">30.04%</text>
+  <text x="28" y="310" fill="#DCEAE5" font-size="15">RESORT HOTEL</text><rect x="28" y="325" width="350" height="17" rx="8" fill="#243A3D"/><rect x="28" y="325" width="246" height="17" rx="8" fill="url(#lime)"/><text x="28" y="365" fill="#CCFF66" font-size="18" font-weight="700">23.48%</text>
+  <text x="28" y="400" fill="#9CB8B2" font-size="13">Cancellation patterns differ by hotel type.</text>
+ </g>
+ <text x="55" y="582" fill="#789991" font-size="12" letter-spacing="1">SOURCE: PROJECT REPOSITORIES · SAMPLE / PUBLIC LEARNING DATA · NOT CLIENT OR EMPLOYER RESULTS</text>
+ <text x="1345" y="582" fill="#CCFF66" font-size="12" text-anchor="end" letter-spacing="2">DD / ANALYTICS</text>
+</g></svg>
