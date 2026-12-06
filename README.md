@@ -1,8 +1,10 @@
 <div align="center">
 
-<video src="https://raw.githubusercontent.com/devanshudwivedi619/devanshudwivedi619/main/jarvisss.mp4" width="560" autoplay muted loop playsinline controls>
-  Your browser may not support inline video. <a href="https://github.com/devanshudwivedi619/devanshudwivedi619/blob/main/jarvisss.mp4">Watch the JARVIS intro video</a>.
-</video>
+<a href="https://github.com/devanshudwivedi619/devanshudwivedi619/blob/main/jarvisss.mp4" title="Click to play the full JARVIS intro">
+  <img src="https://raw.githubusercontent.com/devanshudwivedi619/devanshudwivedi619/main/jarvis-preview.gif" width="320" alt="Animated JARVIS intro preview — click to play the full MP4"/>
+</a>
+
+<sub>J.A.R.V.I.S. SYSTEM ONLINE · CLICK THE PREVIEW TO PLAY</sub>
 
 <br/>
 
