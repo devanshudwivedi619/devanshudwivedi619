@@ -33,7 +33,7 @@ I prefer practical, business-oriented analysis and keep my skill levels transpar
 
 ## ◈ ANALYTICS SNAPSHOT
 
-<img src="./assets/analytics-outcomes.svg" width="100%" alt="Holographic analytics dashboard showing selected results from portfolio learning projects"/>
+<img src="./assets/analytics-snapshot.svg" width="100%" alt="Holographic analytics dashboard showing selected results from portfolio learning projects"/>
 
 <sub>All figures below are from sample/public learning datasets and portfolio projects. They are not client or employer results.</sub>
 
