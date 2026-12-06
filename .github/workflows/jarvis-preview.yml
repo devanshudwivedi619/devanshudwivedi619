@@ -45,3 +45,5 @@ jobs:
             git commit -m "Add optimized animated JARVIS README preview"
             git push
           fi
+
+# Workflow source committed and ready for subsequent push triggers.
