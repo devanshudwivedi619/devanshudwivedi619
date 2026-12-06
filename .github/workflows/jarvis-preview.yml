@@ -1,0 +1,47 @@
+name: Build JARVIS README preview
+
+on:
+  push:
+    paths:
+      - "jarvisss.mp4"
+      - ".github/workflows/jarvis-preview.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-preview:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install FFmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+
+      - name: Create optimized animated GIF
+        run: |
+          set -euo pipefail
+          test -s jarvisss.mp4
+          ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 jarvisss.mp4
+          ffmpeg -y -i jarvisss.mp4 -t 8 -an -vf "fps=8,scale=560:-1:flags=lanczos,split[s0][s1];[s0]palettegen=max_colors=96[p];[s1][p]paletteuse=dither=bayer" -loop 0 jarvis-preview.gif
+          if [ "$(stat -c%s jarvis-preview.gif)" -gt 8000000 ]; then
+            ffmpeg -y -i jarvisss.mp4 -t 6 -an -vf "fps=6,scale=480:-1:flags=lanczos,split[s0][s1];[s0]palettegen=max_colors=64[p];[s1][p]paletteuse=dither=bayer" -loop 0 jarvis-preview.gif
+          fi
+          ls -lh jarvis-preview.gif
+          file jarvis-preview.gif
+
+      - name: Commit preview
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add jarvis-preview.gif
+          if git diff --cached --quiet; then
+            echo "Preview is already up to date."
+          else
+            git commit -m "Add optimized animated JARVIS README preview"
+            git push
+          fi
