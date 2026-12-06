@@ -1,40 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="430" viewBox="0 0 1400 430" role="img" aria-labelledby="title desc">
-<title id="title">Devanshu Dwivedi — Data Analyst</title>
-<desc id="desc">A futuristic holographic analytics interface with glowing cyan data rings, charts, and a central identity panel.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="440" viewBox="0 0 1400 440" role="img" aria-labelledby="title desc">
+<title id="title">Devanshu Dwivedi — Data Analyst holographic profile</title>
+<desc id="desc">A deep navy and teal holographic analytics interface with lime accents, a central identity panel, data plots and dashboard rings.</desc>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050b14"/><stop offset=".55" stop-color="#081a29"/><stop offset="1" stop-color="#03070d"/></linearGradient>
-  <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b9fbff"/><stop offset=".45" stop-color="#39dfff"/><stop offset="1" stop-color="#1686ff"/></linearGradient>
-  <linearGradient id="panel" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#0b2332" stop-opacity=".96"/><stop offset="1" stop-color="#08111d" stop-opacity=".7"/></linearGradient>
-  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#39dfff" stroke-opacity=".10" stroke-width="1"/></pattern>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#061018"/><stop offset=".52" stop-color="#0A252B"/><stop offset="1" stop-color="#071018"/></linearGradient>
+  <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#C8FFF1"/><stop offset=".48" stop-color="#31C7B1"/><stop offset="1" stop-color="#0B6B69"/></linearGradient>
+  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#8DE6D3" stroke-opacity=".10" stroke-width="1"/></pattern>
   <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
-<rect width="1400" height="430" rx="24" fill="url(#bg)"/>
-<rect width="1400" height="430" rx="24" fill="url(#grid)"/>
-<path d="M0 350H1400M0 90H1400" stroke="#39dfff" stroke-opacity=".18"/>
-<g fill="none" stroke="#35dfff" stroke-opacity=".35">
-  <circle cx="1110" cy="212" r="150" stroke-dasharray="3 9"/><circle cx="1110" cy="212" r="124" stroke-dasharray="1 7"/>
-  <circle cx="1110" cy="212" r="96" stroke-width="2"/><path d="M1110 45V379M943 212H1277"/>
-  <path d="M1110 62L1140 92L1110 122L1080 92Z" />
-</g>
-<g filter="url(#glow)" fill="none" stroke="url(#cyan)" stroke-width="3">
-  <path d="M1010 245L1050 206L1082 226L1120 151L1150 180L1198 118"/>
-  <path d="M1002 280H1218" stroke-opacity=".45"/>
-</g>
-<g fill="#9cf5ff" filter="url(#glow)"><circle cx="1050" cy="206" r="5"/><circle cx="1120" cy="151" r="5"/><circle cx="1198" cy="118" r="5"/></g>
-<g transform="translate(90 92)">
-  <rect width="730" height="246" rx="18" fill="url(#panel)" stroke="#39dfff" stroke-opacity=".5"/>
-  <path d="M0 54H730" stroke="#39dfff" stroke-opacity=".25"/>
-  <circle cx="28" cy="27" r="5" fill="#42e6ff"/><circle cx="48" cy="27" r="5" fill="#42e6ff" opacity=".55"/><circle cx="68" cy="27" r="5" fill="#42e6ff" opacity=".25"/>
-  <text x="38" y="112" fill="#a5f6ff" font-family="Arial,sans-serif" font-size="17" letter-spacing="5">DATA • INSIGHTS • DECISIONS</text>
-  <text x="34" y="174" fill="#f4fbff" font-family="Arial,sans-serif" font-size="54" font-weight="700">DEVANSHU DWIVEDI</text>
-  <text x="38" y="214" fill="#48dfff" font-family="Arial,sans-serif" font-size="24" letter-spacing="3">DATA ANALYST</text>
-</g>
-<g transform="translate(900 315)" fill="none" stroke="#45dfff" stroke-width="2" opacity=".8">
-  <path d="M0 48V18H16V48M28 48V0H44V48M56 48V28H72V48M84 48V10H100V48"/>
-  <path d="M-12 58H118" stroke-opacity=".4"/>
-</g>
-<g fill="#a5f6ff" font-family="Arial,sans-serif" font-size="12" letter-spacing="2" opacity=".7">
-  <text x="910" y="78">ANALYTICS CORE // ONLINE</text><text x="1040" y="390">SYSTEM READY</text>
-</g>
-<path d="M24 24H80M24 24V80M1376 24H1320M1376 24V80M24 406H80M24 406V350M1376 406H1320M1376 406V350" fill="none" stroke="#52e7ff" stroke-width="2" opacity=".6"/>
+<rect width="1400" height="440" rx="24" fill="url(#bg)"/><rect width="1400" height="440" rx="24" fill="url(#grid)"/>
+<path d="M0 354H1400M0 82H1400" stroke="#31C7B1" stroke-opacity=".24"/>
+<g fill="none" stroke="#31C7B1" stroke-opacity=".40"><circle cx="1120" cy="218" r="158" stroke-dasharray="3 9"/><circle cx="1120" cy="218" r="130" stroke-dasharray="1 8"/><circle cx="1120" cy="218" r="100" stroke-width="2"/><path d="M1120 42V394M944 218H1296"/></g>
+<g filter="url(#glow)" fill="none" stroke="url(#teal)" stroke-width="3"><path d="M1000 255L1045 214L1080 232L1128 150L1165 182L1225 110"/><path d="M986 286H1240" stroke-opacity=".5"/></g>
+<g fill="#CCFF66" filter="url(#glow)"><circle cx="1045" cy="214" r="5"/><circle cx="1128" cy="150" r="5"/><circle cx="1225" cy="110" r="5"/></g>
+<g transform="translate(78 91)"><rect width="770" height="252" rx="18" fill="#0B1B22" fill-opacity=".92" stroke="#31C7B1" stroke-opacity=".72"/><path d="M0 54H770" stroke="#31C7B1" stroke-opacity=".3"/><circle cx="28" cy="27" r="5" fill="#CCFF66"/><circle cx="48" cy="27" r="5" fill="#31C7B1"/><circle cx="68" cy="27" r="5" fill="#31C7B1" opacity=".4"/><text x="38" y="111" fill="#A8D7CE" font-family="Arial,sans-serif" font-size="17" letter-spacing="5">DATA · INSIGHTS · DECISIONS</text><text x="34" y="177" fill="#F1F7F4" font-family="Arial,sans-serif" font-size="57" font-weight="700">DEVANSHU DWIVEDI</text><text x="38" y="221" fill="#CCFF66" font-family="Arial,sans-serif" font-size="25" letter-spacing="4">DATA ANALYST</text></g>
+<g transform="translate(920 322)" fill="none" stroke="#CCFF66" stroke-width="3" opacity=".9"><path d="M0 48V18H16V48M28 48V0H44V48M56 48V28H72V48M84 48V10H100V48"/><path d="M-12 58H118" stroke-opacity=".45"/></g>
+<g fill="#B4D5CD" font-family="Arial,sans-serif" font-size="12" letter-spacing="2" opacity=".8"><text x="950" y="72">ANALYTICS CORE / ONLINE</text><text x="1060" y="410">SYSTEM READY</text></g>
+<path d="M24 24H82M24 24V82M1376 24H1318M1376 24V82M24 416H82M24 416V358M1376 416H1318M1376 416V358" fill="none" stroke="#CCFF66" stroke-width="2" opacity=".75"/>
 </svg>
